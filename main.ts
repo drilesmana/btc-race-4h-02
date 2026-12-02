@@ -31,7 +31,7 @@
 //
 // Grade-local (new dev window, --driver process):
 //   this bot: +$5.77 net PnL, 57 trades, win rate 66.7%, max drawdown 0.94%.
-//   result_sha256 59a6ebcbe9a4353c3637b1e707033bfcf24548d5f97320610cc936c6129157fc
+//   action_log_sha256 5c2fb9bd992638334f6a87d060d9490d6a4e7ae99309730b124d6ecb967c9a52
 //   (verified on the entry repo, L1 regrade reproduced byte for byte).
 //   For comparison on the same window: 1m bot v2 -$53.09, 24h bot -$31.32.
 //   Old dev window (30 Nov-1 Dec, +290 bps uptrend): -$10.68, a 1.5-trip
